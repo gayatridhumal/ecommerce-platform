@@ -31,6 +31,13 @@ public final class ErrorMessages {
     public static final String STOCK_REQUIRED = "Stock must not be null";
     public static final String RESERVATION_REQUIRED = "Reservation must not be null";
 
+    public static final String EVENT_ID_REQUIRED = "Event id must not be empty";
+    public static final String AGGREGATE_ID_REQUIRED = "Aggregate id must not be empty";
+    public static final String EVENT_TYPE_REQUIRED = "Event type must not be empty";
+    public static final String TOPIC_REQUIRED = "Topic must not be empty";
+    public static final String PAYLOAD_REQUIRED = "Payload must not be empty";
+    public static final String EVENT_REQUIRED = "Event must not be null";
+    public static final String EVENT_JSON_FAILED = "Could not convert the event to JSON";
     private ErrorMessages() {
     }
 }
